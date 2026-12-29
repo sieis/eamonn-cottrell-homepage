@@ -470,15 +470,6 @@
         }
         .post-link:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); color: var(--ink); }
 
-        .post-link time {
-            grid-column: 1;
-            font-size: 0.75rem;
-            font-weight: 600;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-            color: var(--ink-3);
-            font-variant-numeric: tabular-nums;
-        }
         .post-link .post-title { grid-column: 1; font-weight: 620; font-size: 1.0625rem; letter-spacing: -0.015em; line-height: 1.3; }
         .post-link .post-sub { grid-column: 1; font-size: 0.9375rem; color: var(--ink-2); }
         .post-link .post-arrow {
@@ -494,8 +485,6 @@
             transition: transform 240ms var(--ease), background-color 240ms var(--ease), color 240ms var(--ease), border-color 240ms var(--ease);
         }
         .post-link:hover .post-arrow { background: var(--accent); border-color: var(--accent); color: #fff; transform: translateX(3px); }
-
-        .panel-foot { padding: 0.75rem 1.1rem 1rem; }
 
         /* YouTube: dark band */
         .section--dark {
@@ -850,7 +839,7 @@
                 <div class="newsletter-grid">
                     <article class="card card--lift newsletter-card newsletter-card--feature reveal">
                         <span class="chip">Weekly-ish &middot; gotsheet.xyz</span>
-                        <h3>Eamonn Cottrell</h3>
+                        <h3>Got Sheet</h3>
                         <p>AI strategy and automation for normal people and modern businesses. Hands-on walkthroughs of Claude, spreadsheets, and the small tools that run a business.</p>
                         <span class="spacer" aria-hidden="true"></span>
                         <a href="https://www.gotsheet.xyz/subscribe" target="_blank" rel="noopener" class="btn btn--light">Subscribe <span class="arrow" aria-hidden="true">&rarr;</span></a>
@@ -866,64 +855,35 @@
             </div>
         </section>
 
-        <!-- Latest writing -->
+        <!-- Writing -->
         <section id="writing" class="section">
             <div class="container">
                 <div class="section-header reveal">
-                    <span class="eyebrow">Latest writing</span>
-                    <h2>Recent posts</h2>
+                    <span class="eyebrow">Writing</span>
+                    <h2>From the newsletters</h2>
                 </div>
                 <div class="writing-grid">
                     <div class="card post-panel reveal">
                         <div class="panel-head">
-                            <h3>From the newsletter</h3>
+                            <h3>From Got Sheet</h3>
                             <span class="chip">gotsheet.xyz</span>
                         </div>
                         <ul class="post-list">
                             <li>
-                                <a class="post-link" href="https://www.gotsheet.xyz/p/11-ways-i-personally-avoid-hitting-claude-limits" target="_blank" rel="noopener">
-                                    <time datetime="2026-07-12">Jul 12, 2026</time>
-                                    <span class="post-title">11 Ways I Personally Avoid Hitting Claude&rsquo;s Limits</span>
-                                    <span class="post-sub">Still hit them sometimes. Here&rsquo;s what actually helps.</span>
+                                <a class="post-link" href="https://www.gotsheet.xyz/archive" target="_blank" rel="noopener">
+                                    <span class="post-title">Read the archive</span>
+                                    <span class="post-sub">Every issue, newest first.</span>
                                     <span class="post-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
                                 </a>
                             </li>
                             <li>
-                                <a class="post-link" href="https://www.gotsheet.xyz/p/build-with-claude-host-with-cloudflare-pages" target="_blank" rel="noopener">
-                                    <time datetime="2026-06-24">Jun 24, 2026</time>
-                                    <span class="post-title">Build with Claude, Host with Cloudflare Pages</span>
-                                    <span class="post-sub">Publish websites for free.</span>
-                                    <span class="post-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-                                </a>
-                            </li>
-                            <li>
-                                <a class="post-link" href="https://www.gotsheet.xyz/p/they-turned-off-the-best-ai-model-in-the-world-5fde" target="_blank" rel="noopener">
-                                    <time datetime="2026-06-18">Jun 18, 2026</time>
-                                    <span class="post-title">They Turned Off the Best AI Model in the World</span>
-                                    <span class="post-sub">And why it changes nothing about your actual work.</span>
-                                    <span class="post-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-                                </a>
-                            </li>
-                            <li>
-                                <a class="post-link" href="https://www.gotsheet.xyz/p/learn-this-first" target="_blank" rel="noopener">
-                                    <time datetime="2026-06-16">Jun 16, 2026</time>
-                                    <span class="post-title">Learn This First</span>
-                                    <span class="post-sub">Before the next shiny AI tool, learn your own computer.</span>
-                                    <span class="post-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
-                                </a>
-                            </li>
-                            <li>
-                                <a class="post-link" href="https://www.gotsheet.xyz/p/claude-code-on-iphone" target="_blank" rel="noopener">
-                                    <time datetime="2026-05-19">May 19, 2026</time>
-                                    <span class="post-title">Claude Code on a Phone</span>
-                                    <span class="post-sub">Shipping real code from an iPhone.</span>
+                                <a class="post-link" href="https://www.gotsheet.xyz/operations-scorecard" target="_blank" rel="noopener">
+                                    <span class="post-title">Take the free operations scorecard</span>
+                                    <span class="post-sub">Find out what your business should automate first, in about three minutes.</span>
                                     <span class="post-arrow" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
                                 </a>
                             </li>
                         </ul>
-                        <div class="panel-foot">
-                            <a class="text-link" href="https://www.gotsheet.xyz" target="_blank" rel="noopener">All posts <span class="arrow" aria-hidden="true">&rarr;</span></a>
-                        </div>
                     </div>
                     <div class="card post-panel post-panel--tint reveal" style="--i:1">
                         <div class="panel-head">
